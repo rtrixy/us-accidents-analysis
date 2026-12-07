@@ -1,5 +1,7 @@
 # Accidents de la route aux États-Unis : analyse de 7,7 millions d'accidents
 
+> 🗺️ [Carte des accidents graves](https://rtrixy.github.io/us-accidents-analysis/maps/accidents_hotspots.html) · [Carte des profils](https://rtrixy.github.io/us-accidents-analysis/maps/clusters_map.html) · [Notebook en ligne](https://nbviewer.org/github/rtrixy/us-accidents-analysis/blob/main/notebooks/us_accidents_analyse.ipynb)
+
 > **En bref** : à partir de 7,7 millions d'accidents (2016-2023), j'ai cherché quand, où et dans quelles conditions ils se produisent. J'ai regroupé les accidents en profils grâce à K-Means, puis testé des modèles qui prédisent la gravité d'un accident (XGBoost). Le projet débouche sur des recommandations concrètes pour la sécurité routière.
 
 *Hackathon de la formation Data Analyst & IA (La Capsule, mai 2026).*
@@ -60,9 +62,11 @@ Le XGBoost standard affiche 80 % d'accuracy, mais il ne détecte aucun accident 
 4. **Alertes vent fort** sur les axes exposés (ponts, zones côtières).
 
 ## Cartes interactives
-Les cartes Folium se trouvent dans [`maps/`](maps). Il faut les télécharger et les ouvrir dans un navigateur :
-- `accidents_hotspots.html` : carte de chaleur des accidents de gravité 4 ;
-- `clusters_map.html` : échantillon d'accidents colorés par cluster.
+Les cartes Folium s'ouvrent directement dans le navigateur :
+- 🗺️ [**Carte de chaleur des accidents graves**](https://rtrixy.github.io/us-accidents-analysis/maps/accidents_hotspots.html) : zones où se concentrent les accidents de gravité 4 ;
+- 🗺️ [**Carte des profils d'accidents**](https://rtrixy.github.io/us-accidents-analysis/maps/clusters_map.html) : échantillon de 20 000 accidents colorés selon leur cluster K-Means.
+
+Le notebook complet, avec ses sorties, est aussi lisible en ligne sur [nbviewer](https://nbviewer.org/github/rtrixy/us-accidents-analysis/blob/main/notebooks/us_accidents_analyse.ipynb).
 
 ## Structure du dépôt
 ```
